@@ -26,7 +26,7 @@ jobs:
 
       - name: ⛏️ Jalankan Session Harvester (Headed Desktop via Xvfb)
         env:
-          PROXY_SERVER: ${{ secrets.PROXY_SERVER || 'http://uy9rgc3e3tb-country-ID-state-jakarta-city-jakarta-zip-12850:p7c3vz7ey9tz@resi-bridge-us.rainproxy.io:3333' }}
+          PROXY_SERVER: ${{ secrets.PROXY_SERVER || 'https://06h4vp86onp1ef7po64cvrh2khp4g4frfl868oftgn272c18787kereqj0.by-us-fmt-5-edge-7.bringyour.com:7137' }}
           UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
           UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
           HEADED_BROWSER: "1"
