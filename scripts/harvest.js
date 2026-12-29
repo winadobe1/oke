@@ -62,7 +62,7 @@ const IS_FULL_PROXY = !IS_PAC_MODE;
 const IS_HEADED_DESKTOP = process.env.HEADED_BROWSER === '1' || (Boolean(process.env.DISPLAY) && process.platform === 'linux');
 
 // Konfigurasi Residential Proxy Rainproxy Jakarta
-const DEFAULT_PROXY = 'https://06h4vp86onp1ef7po64cvrh2khp4g4frfl868oftgn272c18787kereqj0.by-us-fmt-5-edge-7.bringyour.com:7137';
+const DEFAULT_PROXY = 'http://wxl6r5rnh-cc-ID:623170531077b143@proxy.waroengproxy.com:8000';
 const CONFIGURED_PROXY = IS_NO_PROXY
   ? null
   : process.env.PROXY_SERVER || process.env.RESIDENTIAL_PROXY || DEFAULT_PROXY;
